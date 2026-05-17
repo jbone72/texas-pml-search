@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texas PML Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Texas PML Search</h1>
+
+    <input type="text" id="searchBox" placeholder="Search title, composer, event, grade...">
+
+    <div class="filters">
+        <select id="gradeFilter">
+            <option value="">All Grades</option>
+        </select>
+
+        <select id="eventFilter">
+            <option value="">All Events</option>
+        </select>
+
+        <button id="resetButton">Reset Filters</button>
+    </div>
+
+    <p id="resultCount"></p>
+
+    <table id="resultsTable">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Composer</th>
+                <th>Grade</th>
+                <th>Event</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
